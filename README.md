@@ -36,6 +36,8 @@ The items that can be displayed are statically present only on the SteelSeries G
 
 To remedy that, I've either disabled the attempt to show some tools (shield, bow, crossbow, fishing rod) or likened the tools to others that look similar enough. Please refer to the [changelog](https://github.com/Xarathos-CyS/SteelSeries-GameSense-Minecraft-Fabric-Mod/blob/main/CHANGELOG) for the full changes.
 
+*Note that this mod is limited by the SteelSeries GG application and plugin, this mod is inable to display newly added tools/weapons outside of what has been configured on the plugin, which this project has no control over. As Minecraft continues to develop and update, and new tools/weapons are added, unfortunately this mod will not be able to keep up with that development. help this project continue by letting SteelSeries know to update their plugin as I've already tried to contact them with the issue.
+
 ---
 
 ## How to Build, Run and Use
